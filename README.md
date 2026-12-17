@@ -21,7 +21,7 @@ This repository documents my journey of learning full-stack development from scr
 |---|---|---|
 | 1 | Web Fundamentals | Completed |
 | 2 | HTML | Fundamentals Covered |
-| 3 | CSS | Fundamentals Covered |
+| 3 | CSS | Fundamentals and Flexbox Part 1 Covered |
 | 4 | JavaScript | Upcoming |
 | 5 | Frontend Development | Upcoming |
 | 6 | Backend Development | Upcoming |
@@ -36,6 +36,7 @@ This repository documents my journey of learning full-stack development from scr
 | Day 01 | [Web Fundamentals](Day-01-Web-Fundamentals/README.md) | Covered |
 | Day 02 | [HTML Fundamentals](Day-02-HTML/README.md) | Covered |
 | Day 03 | [CSS Fundamentals](Day-03-CSS/README.md) | Covered |
+| Day 04 — Part 1 | [CSS Flexbox](Day-04-Flexbox/README.md) | Concepts covered; navigation assessment attempted |
 
 ## Learning Approach
 

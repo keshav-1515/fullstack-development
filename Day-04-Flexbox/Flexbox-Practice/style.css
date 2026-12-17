@@ -1,0 +1,33 @@
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+}
+BODY 
+{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.flex-container{
+    height: 400px;
+    display: flex;
+    flex-wrap: wrap;
+    background-color: green;
+    justify-content: ;
+    align-items: center;
+}
+
+.item{
+    width: 400px;
+    height: 400px;
+    background: blue;
+    margin: 10px;
+    color:white;
+
+}
+.item:nth-of-type(1){
+}
+.item:nth-of-type(2){
+}
+.item:nth-of-type(3){
+}
