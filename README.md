@@ -21,7 +21,7 @@ This repository documents my journey of learning full-stack development from scr
 |---|---|---|
 | 1 | Web Fundamentals | Completed |
 | 2 | HTML | Fundamentals Covered |
-| 3 | CSS | Fundamentals, Flexbox and Grid concepts covered |
+| 3 | CSS | Fundamentals, Flexbox, Grid and responsive design concepts covered |
 | 4 | JavaScript | Upcoming |
 | 5 | Frontend Development | Upcoming |
 | 6 | Backend Development | Upcoming |
@@ -38,6 +38,7 @@ This repository documents my journey of learning full-stack development from scr
 | Day 03 | [CSS Fundamentals](Day-03-CSS/README.md) | Covered |
 | Day 04 — Part 1 | [CSS Flexbox](Day-04-Flexbox/README.md) | Concepts covered; navigation assessment attempted |
 | Day 04 — Part 2 | [CSS Grid](Day-04-Grid/README.md) | Concepts covered. Final independent practical assessment pending. |
+| Day 05 | [Responsive Web Design](Day-05-Responsive-Web-Design/README.md) | Concepts covered. Final independent practical assessment pending. |
 
 ## Upcoming Learning Plan
 
@@ -45,7 +46,6 @@ My primary learning plan follows the VIT Full-Stack Development syllabus.
 
 | Stage | Upcoming topics |
 | --- | --- |
-| Day 5 | Responsive Web Design and Media Queries |
 | Day 6 | CSS Animations and Transitions |
 | Day 7 | Bootstrap |
 | JavaScript | JavaScript Essentials, DOM Manipulation, Event Handling, Regular Expressions and Form Validation |
